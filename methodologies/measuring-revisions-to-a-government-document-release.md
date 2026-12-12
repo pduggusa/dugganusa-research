@@ -5,14 +5,14 @@
 **Affiliation:** DugganUSA LLC, Minnesota (independent researcher)
 **Research assistance:** Butterbot (DugganUSA's AI system) and Claude (Anthropic)
 **Date:** December 12, 2026
-**Version:** 1.0
+**Version:** 1.1 (December 12, 2026: tip-intake census, duplicate-log finding, revealed-name count corrected from three to two)
 **License:** CC BY 4.0
 
 ---
 
 ## Abstract
 
-Government document releases are not fixed objects. Files are withdrawn, restored, moved and re-redacted after publication, usually without notice, and a reader who sees only the current site cannot tell what changed. We describe a low-cost method for measuring such revisions from a dated local copy, using HTTP header comparison, cross-folder resolution, same-extractor text comparison and third-party web archives, and we apply it to the U.S. Department of Justice's Epstein files release against a copy taken on January 30, 2026. Of 521 files we hold from the datasets the DOJ withdrew in February 2026, all 521 were served again in December (0 missing). 20 of the 521 (3.8%; 95% Wilson interval 2.5% to 5.9%) differ in size from our copy, against a background rate of 11 changes in 1,439 randomly sampled files from the full release (0.76%; 0.43% to 1.36%). Changes arrived in dated batches between February 19 and May 21, 2026. Where the change is readable as text, every removal we observed is a personal identifier (telephone numbers, an email address, a date of birth, a surname, a tipster's town and ZIP code), and two files had previously blacked-out text revealed. We found no text removed for its subject matter. Naive comparison against our own search index overstated the changes: four files appeared to double in length and two appeared to lose readable passages, and all six effects disappeared when both versions were extracted with the same tool. We report the method, results, the artifacts that nearly produced false findings, and the ethical constraints under which the work was done.
+Government document releases are not fixed objects. Files are withdrawn, restored, moved and re-redacted after publication, usually without notice, and a reader who sees only the current site cannot tell what changed. We describe a low-cost method for measuring such revisions from a dated local copy, using HTTP header comparison, cross-folder resolution, same-extractor text comparison and third-party web archives, and we apply it to the U.S. Department of Justice's Epstein files release against a copy taken on January 30, 2026. Of 521 files we hold from the datasets the DOJ withdrew in February 2026, all 521 were served again in December (0 missing). 20 of the 521 (3.8%; 95% Wilson interval 2.5% to 5.9%) differ in size from our copy, against a background rate of 11 changes in 1,439 randomly sampled files from the full release (0.76%; 0.43% to 1.36%). Changes arrived in dated batches between February 19 and May 21, 2026. Where the change is readable as text, every removal we observed is a personal identifier (telephone numbers, an email address, a date of birth, surnames, tipsters' towns and ZIP codes, and the names of private individuals accused in unverified tips), and several files had previously blacked-out text revealed, including parts of tip allegations. We found no text removed for its subject matter. FBI tip intakes were revised most heavily: 25 of the 30 we had classified changed after January 30, 24 of them on March 16, 2026. Two copies of the same FBI case log now disagree, one revealing two names the other still redacts. Naive comparison against our own search index overstated the changes: four files appeared to double in length and two appeared to lose readable passages, and all six effects disappeared when both versions were extracted with the same tool. We report the method, results, the artifacts that nearly produced false findings, and the ethical constraints under which the work was done.
 
 **Keywords:** document provenance, government transparency, web archiving, redaction, change detection, data journalism, reproducibility
 
@@ -126,12 +126,37 @@ Readable text changes, across both populations:
 | A witness's birth year and the year she turned 14, in a grand jury transcript | removed | 1 |
 | A surname left visible in one line of an FBI report on prospective defense witnesses | removed | 1 |
 | A tipster's town and ZIP code, in two FBI intake records of the same tip | removed | 2 |
-| Three names in the subpoena log | revealed | 1 (same file as above) |
+| Two names in the subpoena log | revealed | 1 (same file as above) |
 | A state name in a prosecution memo | revealed | 1 |
 
 Every readable removal is a personal identifier. No readable removal concerned the subject matter of a document. In two files the revision went the other way: text that had been blacked out is now visible.
 
-### 4.5 Bulk downloads
+### 4.5 FBI tip intakes
+
+We classified 30 tip-intake records (an FBI employee's record of a public tip, unverified by definition). Their current DOJ status:
+
+| Result | Files |
+|---|---|
+| Changed on March 16, 2026 | 24 |
+| Changed on March 5, 2026 | 1 |
+| Unchanged since the original release | 5 |
+
+25 of 30 (83%) against 0.76% for the background population. Same-extractor comparison of the 25:
+
+| Material | Direction | Tips |
+|---|---|---|
+| Tipster town, ZIP code or employer | removed | 12 |
+| Names of private individuals accused in the tip | removed | 2 (one inconsistently: a second accused person in the same tip remains named) |
+| Passages of the allegation, browser details | revealed | 5 |
+| Re-scan only, no material difference | | remainder |
+
+No public figure's name was removed from any tip: where a tip naming a public figure changed, the name is present in both versions. One tip containing a self-identified victim's own location was not changed by the DOJ.
+
+### 4.6 Two copies of one log
+
+The release contains two copies of the same FBI case log (EFTA02730741 and EFTA02730486). The first, revised in early March, now shows two names in entries dated August 2, 2019; the second, unchanged since January 31, shows the same entries as redacted. Both names appear unredacted elsewhere in the release, so the revision removed an over-redaction without updating the duplicate. The same revision removed telephone numbers and a personal email address from the first copy.
+
+### 4.7 Bulk downloads
 
 The DOJ formerly offered each Data Set as a single zip file. Wayback captures show the Data Set 9, 10 and 11 zips responding normally and then returning 404 from February 13, 2026. As of December 2026 the zips are not served. Individual files are.
 
@@ -147,6 +172,7 @@ A fourth limitation is structural rather than an artifact: a redaction drawn ove
 
 ## 6. Limitations
 
+- Release v2.9.0 of this repository was archived twice on Zenodo. Record 10.5281/zenodo.25110622 is a mistaken duplicate that does not contain this paper; 10.5281/zenodo.25110629 is version 1.0.
 - R is still in progress. Its rate will be updated as the sweep completes (about eleven days at the polite request rate).
 - Size and `Last-Modified` detect change, not reason. We report what changed and when, not why.
 - Seven of the 20 W changes are image-level and were deliberately not examined, so the classification in 4.4 covers text only.
@@ -159,7 +185,7 @@ The release contains material concerning victims of sexual abuse, some of them m
 
 - **Forensic distance.** Photographs the DOJ removed or withheld are never opened, copied, described or published. They are identified by number, size and SHA-256 only. Image-only changes were therefore recorded and not examined.
 - **Victim identifiers stay out of public search.** Where a record identifies a victim, the identifying detail is withheld in our public index and the original kept in a private archive.
-- **Later DOJ redactions are applied to our copy.** When the DOJ removed a personal identifier after January 30, we applied the same removal to our public index (9 documents across 5 files, verified by read-back), keeping the original privately.
+- **Later DOJ redactions are applied to our copy.** When the DOJ removed a personal identifier after January 30, we applied the same removal to our public index (31 documents across 16 files, verified by read-back), keeping the original privately.
 - **Our own error.** In February 2026 we published a downloadable archive of documents we believed removed. Under this method, five of its files turned out to be versions the DOJ later re-redacted, including one photograph. We withdrew the archive on December 12, 2026 and said so on the pages that linked it.
 - **No identifiers in this paper.** No removed identifier is reproduced here. A word-frequency figure of removed text was considered and rejected because it would republish the material removed.
 
