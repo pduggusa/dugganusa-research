@@ -1,12 +1,12 @@
-# MedusAIPM: AI Presence Management Methodology
+# AIPM: AI Presence Management Methodology
 
 **Patent #102 — DugganUSA LLC**
-**Version:** 1.0.0
+**Version:** 1.0.1 (December 12, 2026: product name updated; formerly published as "MedusAIPM", a retired name. Method and scores unchanged.)
 **Date:** March 12, 2026
 
 ## Abstract
 
-MedusAIPM measures how AI language models perceive, describe, and recommend organizations. As LLMs replace traditional search for consumer and enterprise decision-making, a company's "AI presence" — the accuracy, sentiment, and structural readability of its digital footprint to AI crawlers — becomes a critical business metric.
+AIPM (formerly MedusAIPM) measures how AI language models perceive, describe, and recommend organizations. As LLMs replace traditional search for consumer and enterprise decision-making, a company's "AI presence" — the accuracy, sentiment, and structural readability of its digital footprint to AI crawlers — becomes a critical business metric.
 
 ## Scoring Model
 
@@ -86,7 +86,7 @@ Free tier: 500 queries/day. Register at [epstein.dugganusa.com/pricing](https://
 
 ```bibtex
 @techreport{duggan2026aipm,
-  title={MedusAIPM: AI Presence Management Methodology},
+  title={AIPM: AI Presence Management Methodology (formerly MedusAIPM)},
   author={Duggan, Patrick},
   year={2026},
   institution={DugganUSA LLC},

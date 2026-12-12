@@ -2,7 +2,8 @@
 
 **Authors:** Patrick Duggan (DugganUSA LLC)
 **Date:** December 8, 2025
-**Version:** 2.0.0
+**Version:** 2.1.0 (December 12, 2026: section 5.2 qualified; section 5.4 added, "When infrastructure has a person behind it"; OTX reference updated)
+**Previous:** 2.0.0, December 8, 2025
 **Status:** Peer-review ready
 
 ## Abstract
@@ -138,7 +139,7 @@ The methodology identifies "novel" indicators - IOCs not yet present in public t
 1. **No human targeting**: Only infrastructure, never individuals
 2. **Transparent methodology**: Open source, documented decisions
 3. **Reversible actions**: All blocks can be undone
-4. **Community validation**: OTX peer review, multiple source correlation
+4. **Community validation**: multiple independent source correlation (the original OTX peer-review channel was retired in July 2026)
 5. **False positive tracking**: Continuous accuracy measurement
 
 ---
@@ -206,6 +207,8 @@ The infrastructure is guilty the moment it's provisioned for malicious purposes.
 
 In Dick's story, the "minority report" occurs when precogs disagree - creating reasonable doubt.
 
+*Qualified in v2.1 (see 5.4): the original sentence below overstated the case. For infrastructure provisioned by an attacker and corroborated by independent sources, there is usually no minority report. For infrastructure an attacker borrowed from someone else, there is.*
+
 For infrastructure, there is no minority report:
 - ThreatFox reports IP as Rhadamanthys C2
 - GreyNoise confirms malicious activity
@@ -223,6 +226,18 @@ Unlike human incarceration, blocking an IP address:
 - Can be continuously re-evaluated
 
 This reversibility eliminates the most severe ethical concerns of Pre-Crime for humans.
+
+### 5.4 When Infrastructure Has a Person Behind It (added v2.1)
+
+Section 5.2 claimed that infrastructure has no minority report. A year of operating the method showed three cases where it does, because a person stands behind the address:
+
+1. **Compromised legitimate hosts.** A hacked small-business website used as a command-and-control relay is malicious infrastructure and a victim at the same time. Blocking its address punishes the owner. Rule adopted: feed the malware hashes and the attacker's own infrastructure, never the victim's host.
+2. **Residential relays and proxy networks.** An address in a residential proxy or operational relay network is usually a person's home connection, enrolled without their knowledge. Rule adopted (December 2026): such addresses are used for hunting only and are never ingested into a blocklist.
+3. **Published crawler and assistant ranges.** Search crawlers and AI assistants that fetch pages on a user's request hit trap paths because they follow links. Rule adopted: their published ranges never enter the feed, and lookups label them rather than call them hostile.
+
+In each case the prediction about the machine is correct and the consequence falls on a person. The infrastructure distinction in section 1.2 holds only where the infrastructure belongs to the attacker. Where ownership is borrowed, the human ethics of Pre-Crime return: presumption of innocence for the owner, and a preference for the least harmful action that still protects defenders.
+
+The same rules apply in our document research, where the subjects are people rather than machines. In the measurement of the DOJ Epstein files release (Duggan 2026, *Measuring Revisions to a Government Document Release*, doi:10.5281/zenodo.25112108), FBI tip intakes, which are unverified accusations, are labelled as such and never treated as evidence; private individuals accused in them are not named; and every withholding is reversible, with originals archived privately.
 
 ---
 
@@ -256,7 +271,7 @@ This reversibility eliminates the most severe ethical concerns of Pre-Crime for 
 
 ### 7.1 Limitations
 
-1. **False positive risk**: Legitimate services may share IP space with malicious actors
+1. **False positive risk**: Legitimate services may share IP space with malicious actors, and malicious services may run on infrastructure borrowed from victims (section 5.4)
 2. **Evasion**: Sophisticated actors can rotate infrastructure faster than detection
 3. **Attribution challenges**: Infrastructure ownership is often obscured
 4. **Scale constraints**: Manual validation doesn't scale to billions of IOCs

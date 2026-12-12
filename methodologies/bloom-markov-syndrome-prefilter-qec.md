@@ -4,7 +4,7 @@
 **ORCID:** [0009-0001-0628-9963](https://orcid.org/0009-0001-0628-9963)
 **Affiliation:** DugganUSA LLC, Minneapolis, Minnesota
 **Date:** April 23, 2026
-**Version:** 1.0
+**Version:** 1.1 (December 12, 2026: fourth domain added to section 8, government document releases)
 **License:** CC BY 4.0
 
 ---
@@ -165,6 +165,9 @@ The HEP L1 application [1][2] is the second domain. The QEC syndrome decoder is 
 | Web telemetry (DugganUSA production) | URL-path sequence | Hash seen before? | Benign / recon / APT | Threat-intel analyst routing |
 | LHC L1 trigger [1][2] | Projected detector event | Topology seen before? | Known physics / pathology / beam-gas | HLT or template pipeline |
 | QEC syndrome (this paper) | Syndrome bitstring | Syndrome seen before? | Single-flip / 2-qubit / readout / cosmic-ray | MWPM, sparse blossom, or neural decoder |
+| Government document release (added v1.1) [R] | Published file: bytes and extracted text | File hash or size seen before (dated reference copy, SHA-256 manifest)? | Re-scan or OCR noise / image-level / identifier redaction / revealed text | Human reader under forensic-distance rules |
+
+**A fourth domain, measured (added v1.1).** In December 2026 the first stage ran on real data: 521 files from a government document release, checked against a dated copy, flagged 20 changed files, and a random background sample flagged 11 of 1,439 [R]. The second stage was done by hand, by same-extractor comparison and reading, and one of the 20 was misfiled before a recheck; that error is the practical argument for a trained noise family. Re-scan noise has a learnable character-substitution signature, so an OCR-noise Markov family scored per changed token, routing whatever is least likely under it to a human, is the proposed automation. It is not yet built.
 
 The observation that pulsars, Higgs candidates, and MBQC stabilizer measurements are all photon-counting / detection problems with shared signal-detection math is the cross-domain anchor that produced this three-paper arc. The specific move here — lift the bloom + Markov architecture out of the L1 trigger context and drop it into the QEC decoder context — is the contribution of this paper.
 
@@ -236,6 +239,8 @@ This is applied work, not theory. It slots into the classical control plane alon
 [19] PsiQuantum. (2025). "PsiQuantum Raises $1 Billion to Build Million-Qubit Scale, Fault-Tolerant Quantum Computers." Series E announcement, September 10, 2025.
 
 [20] Kim, J., et al. (2021). "Aquabolt-XL: Samsung HBM2-PIM with in-memory processing for ML accelerators and beyond." *Hot Chips 33*. In-memory compute bandwidth relevant to Markov transition-table lookups at scale.
+
+[R] P. Duggan, "Measuring Revisions to a Government Document Release: Restoration, Re-redaction and Provenance in the DOJ Epstein Files, January to December 2026," DugganUSA Research, v1.2, December 2026. doi:10.5281/zenodo.25112108
 
 ---
 
