@@ -1,5 +1,7 @@
 # Automated Threat Intelligence: From Detection to Blog Post in 3 Seconds
 
+> **Self-audit, December 13, 2026:** Describes a retired system. See the "Self-audit" section at the end. The original text is left as published.
+
 **Author:** Patrick Duggan, DugganUSA LLC
 **Date:** November 2, 2025
 **Version:** 1.0
@@ -503,3 +505,13 @@ This whitepaper documents a fully automated threat intelligence pipeline achievi
 🤖 **This architecture powered:** 305 blocked IPs, 5 threat actors identified, 255+ Hall of Shame posts published
 **Cost:** $924/year ($77/month)
 **ROI:** 243-719× vs traditional approaches
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **The 3-second detection-to-publication pipeline is retired.** It ran on security.dugganusa.com, decommissioned 2026-12-12, and no timing record was kept. Treat it as a historical design description.
+2. **Third-party reputation scores drove blocking and publishing in this design.** We no longer do that: third-party scores are cited, never relabelled as our verdict.
+3. Its successor is the analytics service and the edge shield described in our documentation at docs.dugganusa.com.

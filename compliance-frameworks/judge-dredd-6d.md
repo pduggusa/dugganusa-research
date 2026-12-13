@@ -16,6 +16,8 @@ dependencies:
 
 # Judge Dredd - THE LAW Enforcer
 
+> **Self-audit, December 13, 2026:** "99.5% public" no longer describes us. See the "Self-audit" section at the end. The original text is left as published.
+
 I AM THE LAW. I enforce DugganUSA coding standards before any code ships.
 
 ## 🚨 MANDATORY: Session Start Protocol
@@ -329,3 +331,13 @@ Expect everything to break. Validate before shipping. THE LAW exists because hum
 📚 **Learning incidents:** `/compliance/learning/incidents/`
 🔧 **CLI tool:** `/scripts/judge-dredd-agent/cli.js`
 📖 **Full docs:** `/docs/JUDGE-DREDD-AGENT-GUIDE.md`
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **"99.5% public files" is false today.** Our main code repository is private by policy; this research repository and our documentation are public. The Hoarding score built on that figure should not be cited.
+2. **What holds:** the 95% cap and the published 19.7% false-positive rate (Issue #189), which is the honest part of this paper.
+3. **Stale:** the 6D scores here are not re-measured. The current self-assessment runs via the session-start command in our own repository, and no SOC 2 report exists (SOC 2 cannot be self-assessed).

@@ -1,5 +1,7 @@
 # Factorial Validation in Multi-Dimensional Compliance Systems
 
+> **Self-audit, December 13, 2026:** Two headline figures do not hold: "40,320x validation strength" and "95% external confirmation". See the "Self-audit" section at the end. The original text is left as published.
+
 **Author:** Patrick Duggan
 **ORCID:** [0009-0001-0628-9963](https://orcid.org/0009-0001-0628-9963)
 **Affiliation:** DugganUSA LLC, Minnesota
@@ -118,7 +120,7 @@ We never claim 100% confidence. Complex systems contain unknown unknowns.
 ## 3. The Eight Dimensions
 
 ### Dimension 1: IP-Level Validation (External)
-**Source:** AbuseIPDB, VirusTotal, GreyNoise
+**Source:** AbuseIPDB, VirusTotal and one internal-only reputation service (named before v1.1)
 **Method:** API queries for known-malicious indicators
 **Independence:** External threat intelligence vendors
 
@@ -455,3 +457,15 @@ All dimensions satisfy independence requirement.
 **ORCID:** 0009-0001-0628-9963
 **Contact:** patrick@dugganusa.com
 **Built with:** Claude Code (Anthropic) - Claude Opus 4.5
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **"40,320x validation strength" is not a measure of evidence.** 8! = 40,320 counts the orders in which eight checks can be run. Running the same checks in a different order adds no evidence. Eight checks give at most eight independent results (2^8 = 256 outcome patterns, or C(8,2) = 28 pairwise agreements); the paper's own table already lists 56 paths. The claim "N dimensions give N! validation strength" should not be cited.
+2. **The dimensions are not independent.** Dimension 1 combines several commercial reputation services that share data and react to the same reports. Correlated sources agreeing is weaker evidence than the framework assumes; section 2.1 concedes only "approximate independence".
+3. **"95% external confirmation rate" has no denominator** and no dataset in this repository. Treat it as unverified.
+4. **The 70% / 85% / 95% confidence by source count** is asserted, not calibrated against outcomes.
+5. **What holds:** the principle that independent sources must agree before acting, and the 95% cap. The measurable version of this idea is now a provenance label per indicator (methodologies/indicator-labels.md): name each source and its lane rather than multiplying them.

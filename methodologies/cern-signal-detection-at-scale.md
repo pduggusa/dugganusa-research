@@ -1,5 +1,7 @@
 # The CERN Method: Signal Detection at Scale — From Higgs Bosons to Hidden Networks
 
+> **Self-audit, December 13, 2026:** Dated snapshot of corpus size. See the "Self-audit" section at the end. The original text is left as published.
+
 **Author:** Patrick Duggan
 **ORCID:** [0009-0001-0628-9963](https://orcid.org/0009-0001-0628-9963)
 **Affiliation:** DugganUSA LLC, Minnesota
@@ -368,3 +370,11 @@ CERN's open science philosophy — publish the data, let anyone re-analyze it �
 **Document Hash:** [Computed on commit]
 **Last Updated:** February 22, 2026
 **Status:** Pre-print / Working Paper
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **"7.4M documents"** was the corpus at writing. On December 13, 2026 it was 49.4M documents across 89 indexes (live: https://analytics.dugganusa.com/api/v1/search/stats). The method is unaffected.

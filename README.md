@@ -37,114 +37,112 @@ The research pipeline:
 
 ## Research Portfolio
 
-This repository contains peer-review-ready research from DugganUSA's threat intelligence and security automation work. All research is evidence-backed with production validation.
+Every paper below exists in this repository. Its **standing** comes from the self-audit of December 13, 2026 (table further down), not from the paper's own claims.
 
-### Threat Intelligence (Tier 1 - High Impact)
+### Threat Intelligence
 
-| Publication | Status | Venue Target | Evidence |
-|-------------|--------|--------------|----------|
-| [Supply Chain Attack Detection: Patterns 38-43](./threat-intelligence/pattern-38-supply-chain-attacks.md) | Ready | USENIX Security, IEEE S&P | 5 suspended GitHub accounts |
-| [Shai-Hulud V2: Self-Propagating npm Worm Analysis](./threat-intelligence/shai-hulud-npm-worm.md) | Ready | NDSS, ACM CCS | 700+ compromised packages |
-| [Threat Actor Attribution at Scale](./threat-intelligence/threat-actor-attribution.md) | Published | Whitepaper | 305 IPs, 5 actors, 90%+ confidence |
-| [Automated Threat Intelligence Architecture](./threat-intelligence/automated-threat-intel-architecture.md) | Published | Whitepaper | 3-second detection-to-publication |
+| Publication | Standing after self-audit |
+|-------------|---------------------------|
+| [Supply Chain Attack Detection: Patterns 38-47](./threat-intelligence/pattern-38-supply-chain-attacks.md) | Patterns hold and run in production (GitHub Hunt). Ground truth corrected: 4 suspended accounts, not 5 |
+| [Threat Actor Attribution at Scale](./threat-intelligence/threat-actor-attribution-at-scale.md) | Dated snapshot; dataset retired with its service, attribution leaned on third-party scores |
+| [Automated Threat Intelligence Architecture](./threat-intelligence/automated-threat-intelligence-architecture.md) | Historical: describes a system retired 2026-12-12 |
+| [Daily report, 2025-12-04](./threat-intelligence/daily-reports/2025-12-04-volley.md) | Severity breakdown does not add up (162 vs 128) |
 
-### Detection Rules (Tier 1 - Immediately Deployable)
+### Detection Rules
 
-| Rule Set | Rules | Formats | FPR Range |
-|----------|-------|---------|-----------|
-| [DugganUSA Detection Rules](./detection-rules/) | 13 | Sigma, Splunk, KQL, JSON | <1% - 20% |
+| Rule set | Standing |
+|----------|----------|
+| [DugganUSA Detection Rules](./detection-rules/) | 17 rules live via the API; 7 documented here. False-positive rates (under 1% to 20%) match the live API. "94.04% precision after curation" unverified |
 
-Production-tested on 1,500+ blocked IPs with 94.04% precision after curation.
+### Compliance Frameworks
 
-### Compliance Frameworks (Tier 2 - Novel Methodology)
+| Framework | Standing |
+|-----------|----------|
+| [Judge Dredd 6D Verification](./compliance-frameworks/judge-dredd-6d.md) | 95% cap and the published 19.7% false-positive rate hold; "99.5% public" does not; scores not re-measured |
 
-| Framework | Novelty | Status |
-|-----------|---------|--------|
-| [Judge Dredd 6D Verification](./compliance-frameworks/judge-dredd-6d.md) | Compliance-as-code with ethical metrics | Production |
-| [FDA 510(k) Automation](./compliance-frameworks/fda-510k-automation.md) | Healthcare device compliance-as-code | 95% self-scored readiness (not an FDA determination) |
+### Methodologies
 
-### Methodologies (Tier 2 - Original Frameworks)
+| Framework | Standing |
+|-----------|----------|
+| [Measuring Revisions to a Government Document Release](./methodologies/measuring-revisions-to-a-government-document-release.md) | **Holds.** Denominators, Wilson intervals, dated copy. The model for the rest |
+| [Indicator Labels v1.0](./methodologies/indicator-labels.md) | Specification, in production (canonical page on docs.dugganusa.com) |
+| [PreCrime for Security](./methodologies/precrime-security-methodology.md) | **Headline claim corrected (v2.2).** The "novel" C2s came from ThreatFox; ethical argument holds |
+| [Convergent Evolution Metrics (8D)](./methodologies/factorial-validation-8d.md) | **"40,320x" withdrawn** (permutations are not evidence); "95% confirmation" unverified |
+| [Interstellar Engineering Analysis v1.4](./methodologies/interstellar-engineering-analysis.md) | 7 predictions scored: 0 confirmed, 1 falsified, 6 unconfirmed. Did not meet its own bar |
+| [Markov Novelty Classification (second stage)](./methodologies/markov-novelty-classification-second-stage.md) | Runs in production; corpus figures are dated; FPGA latency is design arithmetic |
+| [Bloom Filter Novelty Trigger (L1)](./methodologies/bloom-filter-novelty-trigger-l1.md) | Honest survey; hardware figures from vendor literature; nothing built |
+| [Bloom-Markov Syndrome Prefilter (QEC)](./methodologies/bloom-markov-syndrome-prefilter-qec.md) | Honest survey and argument; nothing built |
+| [AIPM: AI Presence Management](./methodologies/aipm-ai-presence-management.md) | Method holds; audits run in production |
+| [The CERN Method: Signal Detection at Scale](./methodologies/cern-signal-detection-at-scale.md) | Method holds; corpus size dated (7.4M then, 49.4M now) |
+| [PsyOps Detection Framework](./methodologies/psyops-detection-framework.md) | A scoring method; no accuracy claim and no validation set |
+| [D&D Threat Taxonomy](./methodologies/dnd-threat-taxonomy.md) | Dated snapshot (December 2025) |
+| [Story Density Analyzer](./methodologies/story-density-analyzer.md) | Ratio arithmetic holds on one post; engagement figures unverified |
 
-| Framework | Innovation | Validation |
-|-----------|------------|------------|
-| [Indicator Labels v1.0](./methodologies/indicator-labels.md) | Open label set for threat-feed provenance: lane, exact vs range, origin, two clocks; explicit "unknown" in every set | In production in the DugganUSA feed and Sentinel/Defender cases (2026-12-13) |
-| [D&D Threat Taxonomy](./methodologies/dnd-threat-taxonomy.md) | Gamified threat classification (CR 0-30+) | 1,422 IPs, 243 Divine-tier |
-| [Story Density Analyzer (120.9 Ratio)](./methodologies/story-density-analyzer.md) | Quantified engagement in technical writing | 8m 26s avg session, 0.3% bounce |
-| [PsyOps Detection Framework](./methodologies/psyops-detection-framework.md) | 20-point manipulation scoring | 95% confidence cap |
-| [Convergent Evolution Metrics](./methodologies/factorial-validation-8d.md) | 8D validation with factorial strength | 40,320x cross-validation |
-| [Interstellar Engineering Analysis v1.4](./methodologies/interstellar-engineering-analysis.md) | Engineering-first methodology for ISO assessment | 3I/ATLAS: 7 falsifiable Jupiter predictions. **Scored Dec 13, 2026 (v1.4): 0 confirmed, 1 falsified, 6 unconfirmed. Did not meet its own bar.** |
-| [The CERN Method: Signal Detection at Scale](./methodologies/cern-signal-detection-at-scale.md) | CERN pipeline applied to intelligence analysis, Ma'at Standard | 7.4M docs, 95% confidence cap |
+### Not yet written
 
-### Case Studies (Supporting Evidence)
+Earlier versions of this README listed these as "Ready" or "Published". None was ever committed to this repository. They are candidates, not papers:
 
-| Case | Type | Outcome |
-|------|------|---------|
-| [Canada Residential Proxy Investigation](./case-studies/canada-proxy-scraping.md) | OSINT | Layer3 Intel attribution (95% confidence) |
-| [Singapore Health Monitoring](./case-studies/singapore-health-monitoring.md) | Post-breach surveillance | Statistical anomaly (+32.9σ) |
-| [Pattern 28 TLS Honeypot](./case-studies/pattern-28-tls-honeypot.md) | Defensive research | Documented failure (honest reporting) |
+- Shai-Hulud V2: Self-Propagating npm Worm Analysis (a blog analysis exists; no paper)
+- FDA 510(k) compliance-as-code
+- Case studies: Canada residential proxy investigation; Singapore health monitoring; Pattern 28 TLS honeypot (a documented failure)
 
 ---
 
-## Academic Metrics
+## Self-Audit (December 13, 2026)
 
-**Total Research Artifacts:** 45+
-**Publication-Ready:** 60%+
-**Novel Contributions:** 6 highly novel, 2 moderately novel
-**Evidence Base:** 1,500+ blocked IPs, 305 attributed, 5 threat actors identified
-**Production Validation:** All research tested in live environment
+Every headline claim was re-checked against live data, public records and the papers' own text. Each corrected paper carries a dated "Self-audit" section; original text is left as published.
+
+| Claim | Where | Verdict | Evidence |
+|-------|-------|---------|----------|
+| 8 C2 servers "absent from all public blocklists"; 75% / 88.9% novel | PreCrime | **Refuted** | The paper's input was ThreatFox, a public blocklist; "novel" meant no GitHub code-search hits; n = 9 |
+| Third-party reputation verdicts published | PreCrime | **Removed** | That service's terms do not permit publishing its verdicts |
+| 40,320x validation strength | Factorial 8D | **Refuted** | 8! counts orderings of checks, not evidence |
+| 95% external confirmation | Factorial 8D | Unverified | No denominator or dataset |
+| 5 suspended accounts as ground truth | Pattern 38 | **Corrected to 4** | anuxagfr returned HTTP 200 on 2026-12-13 |
+| 128 accounts = 8 + 26 + 120 + 8 | Daily report | **Refuted** | Sums to 162 |
+| 13 detection rules | Rules | Stale | 17 live via the API |
+| 99.5% public files | Dredd 6D, README | **Refuted** | Our main code repository is private by policy |
+| 7 papers "Ready" | README | **Refuted** | Never committed |
+| 3-second detection-to-publication | Architecture | Retired | System decommissioned 2026-12-12 |
+| 305 IPs, 5 actors, 90%+ confidence | Attribution | Unverifiable | Dataset retired, no snapshot |
+| 1,422 IPs, 243 Divine tier | D&D | Dated snapshot | No saved split |
+| 8m 26s session, 0.3% bounce | Story density | Unverifiable | No analytics record |
+| 94.04% precision after curation | Rules | Unverifiable | No evaluation set |
+| 7.4M documents | CERN | Stale | 49.4M on 2026-12-13 |
+| 3I/ATLAS: 4 of 7 predictions = compelling | Interstellar | **Not met** | 0 confirmed, 1 falsified, 6 unconfirmed |
+| Revisions: 20/521 = 3.8% (Wilson 2.5 to 5.9%) | Revisions | Holds | Arithmetic and method re-checked |
+| Rule false-positive rates under 1% to 20% | Rules | Holds | Match the live API |
+
+What we changed because of it: every figure in this README now carries a date and a live endpoint, predictions get a scoring date when they ship, and an ingest timestamp is never presented as a detection date.
+
+---
+
+## Current Figures (December 13, 2026)
+
+- **Corpus:** 49.4M documents across 89 indexes, 2.41M indicators (live: https://analytics.dugganusa.com/api/v1/search/stats)
+- **Feed uniqueness against ThreatFox:** measured weekly by stratum with sample sizes (live: https://analytics.dugganusa.com/api/v1/feed-uniqueness). On 2026-12-13 the GitHub Hunt stratum was 100 of 100 sampled records not in ThreatFox
+- **Papers in this repository:** 17 (13 methodology and threat-intelligence papers, 1 compliance paper, 1 detection-rule set, 1 daily report, 1 specification)
 
 ---
 
 ## Citation
 
-If you use this research, please cite:
+If you use this research, please cite the concept DOI (always the latest release) or a specific version DOI from Zenodo:
 
-```bibtex
-@software{duggan2025butterbot,
-  author = {Duggan, Patrick},
-  title = {DugganUSA Threat Intelligence Research},
-  year = {2025},
-  publisher = {Zenodo},
-  url = {https://github.com/patrickduggan/enterprise-extraction-platform},
-  orcid = {0009-0001-0628-9963}
-}
-```
+> Duggan, P. *DugganUSA Threat Intelligence Research.* DugganUSA LLC. Zenodo. https://doi.org/10.5281/zenodo.17810099
 
-Or use the `CITATION.cff` file in the repository root.
+Or use the `CITATION.cff` file in the repository root. Repository: https://github.com/pduggusa/dugganusa-research
 
 ---
 
-## Submission Roadmap
+## Sharing
 
-### Tier 1 Venues (High Impact)
-- **USENIX Security** - Pattern 38-43 supply chain research
-- **IEEE S&P** - Threat actor attribution methodology
-- **NDSS** - Shai-Hulud npm worm analysis
-- **ACM CCS** - Automated threat intelligence architecture
+> "Detection catches known-bad. Sharing catches everyone else's unknown-bad."
 
-### Tier 2 Venues (Domain-Specific)
-- **RAID** - Detection rules with measured FPR
-- **IEEE TDSC** - Compliance-as-code (Judge Dredd 6D)
-- **CHI** - Story density engagement framework
+This research is free and open under CC BY 4.0: commercial use requires attribution only. Our main code repository is private; our research and documentation are public.
 
-### Industry Publications
-- **Black Hat / DEF CON** - Live demos of detection patterns
-- **BSides** - Compliance automation talks
-- **SANS Reading Room** - Detection rule whitepapers
+**Epistemic humility:** 95% confidence cap. Nothing is 100%, and when we are wrong we publish it here.
 
 ---
 
-## Democratic Sharing Philosophy
-
-> "Detection catches known-bad. Sharing catches everyone else's unknown-bad. Together we're unstoppable."
-
-All research is free and open. Commercial use requires attribution only.
-
-**Trust Arbitrage Score:** 7.1x (evidence-to-claims ratio)
-**Democratic Sharing Score:** 99.5% public files
-**Epistemic Humility:** 95% confidence cap (never claim 100%)
-
----
-
-**Last Updated:** December 3, 2025
-**Version:** 1.0
+**Last updated:** December 13, 2026 (v2.13.0, self-audit)

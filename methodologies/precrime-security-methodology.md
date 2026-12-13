@@ -2,13 +2,13 @@
 
 **Authors:** Patrick Duggan (DugganUSA LLC)
 **Date:** December 8, 2025
-**Version:** 2.1.0 (December 12, 2026: section 5.2 qualified; section 5.4 added, "When infrastructure has a person behind it"; OTX reference updated)
+**Version:** 2.2.0 (December 13, 2026: self-audit correction, section 9; abstract claim corrected; third-party reputation service references removed per its terms). 2.1.0 (December 12, 2026: section 5.2 qualified; section 5.4 added, "When infrastructure has a person behind it"; OTX reference updated)
 **Previous:** 2.0.0, December 8, 2025
-**Status:** Peer-review ready
+**Status:** Corrected (v2.2.0). The original headline claim does not hold; see section 9.
 
 ## Abstract
 
-This paper introduces "PreCrime for Security" - a methodology for detecting and blocking malicious infrastructure before attacks occur. Unlike predictive policing approaches that target human behavior, infrastructure prediction operates on deterministic systems without moral agency, avoiding the ethical concerns that have plagued Pre-Crime concepts since Philip K. Dick's 1956 short story. We demonstrate empirical results from a $75/month threat intelligence operation that achieved 75% novel detection rate, identifying 8 command-and-control servers absent from all public blocklists. This methodology is implemented in the Judge Dredd agent system.
+This paper introduces "PreCrime for Security" - a methodology for detecting and blocking malicious infrastructure before attacks occur. Unlike predictive policing approaches that target human behavior, infrastructure prediction operates on deterministic systems without moral agency, avoiding the ethical concerns that have plagued Pre-Crime concepts since Philip K. Dick's 1956 short story. We demonstrate empirical results from a $75/month threat intelligence operation that achieved 75% novel detection rate, identifying 8 command-and-control servers absent from all public blocklists. This methodology is implemented in the Judge Dredd agent system. **v2.2 correction (December 13, 2026):** the claim above does not hold. The nine IPs were pulled from ThreatFox, a public blocklist, so they were not absent from public blocklists; "novel" in section 4 meant only "no GitHub code-search hits". The abstract's 75% also disagrees with section 4's 8/9 = 88.9%, from nine IPs. See section 9.
 
 **Keywords:** threat intelligence, predictive security, Pre-Crime, infrastructure detection, OSINT, ethical AI
 
@@ -103,7 +103,7 @@ Fortinet (2025 Predictions): "Cyber criminals have been spending more time 'left
 │                                                      │
 │  INPUTS (The Visions):                              │
 │  ├── ThreatFox API (C2 infrastructure)              │
-│  ├── GreyNoise (IP reputation)                      │
+│  ├── IP reputation service (named before v2.2)      │
 │  ├── URLhaus (Malicious domains)                    │
 │  ├── Shodan (Infrastructure fingerprints)           │
 │  └── Reverse DNS (Domain correlations)              │
@@ -128,7 +128,7 @@ Fortinet (2025 Predictions): "Cyber criminals have been spending more time 'left
 
 The methodology identifies "novel" indicators - IOCs not yet present in public threat feeds:
 
-1. **Collect**: Pull IOCs from ThreatFox, URLhaus, GreyNoise
+1. **Collect**: Pull IOCs from ThreatFox and URLhaus, plus an IP reputation service (named before v2.2; see section 9)
 2. **Enrich**: Cross-reference with reputation services
 3. **Validate**: Search GitHub for existing presence
 4. **Score**: GitHub hits = 0 means NOVEL
@@ -148,7 +148,7 @@ The methodology identifies "novel" indicators - IOCs not yet present in public t
 
 ### 4.1 Case Study: December 8, 2025 GitHub Hunt
 
-**Input**: ThreatFox returned 2,465 IOCs; GreyNoise enrichment flagged 9 IPs
+**Input**: ThreatFox returned 2,465 IOCs; IP reputation enrichment flagged 9 IPs (service named before v2.2; see section 9)
 
 **Process**: GitHub code search for each IP address
 
@@ -211,7 +211,7 @@ In Dick's story, the "minority report" occurs when precogs disagree - creating r
 
 For infrastructure, there is no minority report:
 - ThreatFox reports IP as Rhadamanthys C2
-- GreyNoise confirms malicious activity
+- A second reputation service agreed (named before v2.2)
 - Same /24 subnet as known credential harvester
 - No alternate future where server becomes legitimate
 
@@ -302,6 +302,20 @@ That's the difference between dystopian fiction and practical security engineeri
 
 ---
 
+## 9. v2.2 Correction: Self-Audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim. This paper's did not hold. The original text above is left as published, apart from the removal described in item 4.
+
+1. **"8 command-and-control servers absent from all public blocklists" is wrong.** Section 4.1 says the input was 2,465 records from ThreatFox. Every IP in the table therefore was on a public blocklist on the day it was collected. "Novel" here measured one thing only: zero hits in a GitHub code search. That is a measure of how little the indicator had been written about on GitHub, not of early detection. Credit for listing these servers belongs to ThreatFox and its reporters.
+2. **75% versus 88.9%.** The abstract says 75%; section 4.1 computes 8/9 = 88.9%. Both rest on nine IPs, too few for any rate to generalise.
+3. **This figure travelled.** "88.9% novel detection rate" appeared in this repository's CITATION.cff abstract and README until v2.12.0. It should not be cited. Its honest successor is a different measurement: the weekly feed-uniqueness sample against ThreatFox, served live at https://analytics.dugganusa.com/api/v1/feed-uniqueness, which compares stratified samples of our own records with ThreatFox's and reports the sample size. Cite that by date and stratum, never as "novel detection".
+4. **Removed:** v2.1 and earlier named a third-party IP reputation service and linked its verdict for one IP. That service's terms do not permit publishing its verdicts, so the name and the link were removed in v2.2 (the Appendix A example now cites ThreatFox, the actual source). The earlier text remains in this repository's version history and in archived releases.
+5. **What still holds:** the ethical argument (sections 5.1 to 5.4) and the method of predicting infrastructure rather than people. Both are qualitative and unaffected.
+
+What we changed in practice: lead claims now require a first-party receipt or independent corroboration that predates the comparator, and an ingest timestamp is never presented as a detection date (published as the "two clocks" rule in DugganUSA Indicator Labels v1.0, methodologies/indicator-labels.md).
+
+---
+
 ## References
 
 1. Dick, P.K. (1956). "The Minority Report." Fantastic Universe.
@@ -349,8 +363,8 @@ The Judge Dredd system outputs machine-readable STIX 2.1 bundles:
       "confidence": 90,
       "external_references": [
         {
-          "source_name": "GreyNoise",
-          "url": "https://viz.greynoise.io/ip/45.148.10.143"
+          "source_name": "ThreatFox",
+          "url": "https://threatfox.abuse.ch/browse/"
         }
       ]
     }

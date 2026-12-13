@@ -13,6 +13,8 @@ dependencies:
 
 # Story Density Analyzer - 120.9 Magic Ratio
 
+> **Self-audit, December 13, 2026:** The engagement figures have no record behind them. See the "Self-audit" section at the end. The original text is left as published.
+
 Optimize technical writing for maximum engagement using Gonzo journalism principles: proper names, specific places, concrete incidents, emotional honesty, first-person witness.
 
 ## The Magic Ratio: 120.9 Signals per 1000 Words
@@ -500,3 +502,12 @@ For threat intel posts, keeping as code is fine - our audience understands.
 🎯 **Evidence:** `/authoring/evidence/john-duggan-uss-alaska-story.md` (120.9 exemplar)
 📚 **Cultural refs:** Support the artists (Amazon, Apple Music links)
 📝 **Wix Publisher:** `node scripts/wix-publish.js <file> --publish`
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **"8m 26s average session, 0.3% bounce"** has no saved analytics snapshot, date or source, and a 0.3% bounce rate is implausible without one. Treat both as unverified.
+2. **120.9 signals per 1,000 words** is correct arithmetic (85 / 703 words) but comes from one post (n = 1).

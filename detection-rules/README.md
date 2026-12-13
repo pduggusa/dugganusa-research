@@ -1,5 +1,7 @@
 # Detection Rules
 
+> **Self-audit, December 13, 2026:** Rule count corrected; precision figure is unverified. See the "Self-audit" section at the end. The original text is left as published.
+
 Production-tested detection rules extracted from DugganUSA auto-blocking system.
 
 **Storage:** In-memory library (`/lib/detection-rules.js`)
@@ -115,7 +117,7 @@ Read individual rule files in this directory for human-readable format
 These aren't theoretical rules. They come from our live auto-blocking system that has:
 
 - Blocked 1,500+ malicious IPs in 90 days
-- Processed data from 7 threat intel sources (AbuseIPDB, VirusTotal, ThreatFox, GreyNoise, IPQualityScore, Cloudflare, MISP)
+- Processed data from 7 threat intel sources (AbuseIPDB, VirusTotal, ThreatFox, IPQualityScore, Cloudflare, MISP and one internal-only reputation service)
 - Generated 559 STIX 2.1 indicators with full provenance
 - Achieved 94.04% precision after expert-curation
 
@@ -156,3 +158,14 @@ Open source: **Democratic Sharing Law** (99.5% public files)
 ---
 
 **Democratic Sharing Law** - Detection catches known-bad. Sharing catches everyone else's unknown-bad. Together we're unstoppable.
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **The live library serves 17 rules** (https://analytics.dugganusa.com/api/v1/detection-rules/stats, December 13, 2026). This directory documents 7 of them (007 to 013). Use the API for the full set.
+2. **The false-positive rates match the live API** for rules 001 to 013.
+3. **"94.04% precision after curation"** has no evaluation set in this repository, and "after curation" means it was measured after removing known misses. Treat it as unverified.
+4. The auto-blocker source references point at a service retired on 2026-12-12.

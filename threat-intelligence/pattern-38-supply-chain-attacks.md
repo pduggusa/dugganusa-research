@@ -1,5 +1,7 @@
 # Supply Chain Attack Detection in Open Source Ecosystems: A Pattern-Based Approach
 
+> **Self-audit, December 13, 2026:** Ground truth corrected: 4 of the 5 accounts are suspended, not 5. See the "Self-audit" section at the end. The original text is left as published.
+
 **Authors:** Patrick Duggan
 **Affiliation:** DugganUSA LLC, Minnesota
 **ORCID:** [0009-0001-0628-9963](https://orcid.org/0009-0001-0628-9963)
@@ -364,3 +366,13 @@ tags:
 **Distribution:** Unlimited
 **ORCID:** 0009-0001-0628-9963
 **Contact:** patrick@dugganusa.com
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **anuxagfr is not suspended.** On December 13, 2026 its GitHub profile returned HTTP 200 and the API showed the account (created 2024-08-11, 18 public repositories). The table marks it "Suspended: Yes"; that is wrong as of today. Either it was restored or it was never suspended; we have no receipt either way. The other four (FireSuper, rampubg14-cmyk, winchmrsmilegodsgf, tszbphcr3074) return 404. Ground truth is 4 accounts.
+2. **Unverifiable as published:** the "exponential improvement" and 2x to 5x combination multipliers (no baseline data), C2 "across 6 countries" (no indicator list), and "15+ accounts mapped" (accounts not named).
+3. **What holds:** the detection patterns themselves, and the production lane they became. GitHub Hunt runs daily; on December 13, 2026 its weekly sample was 100 of 100 records not in ThreatFox (https://analytics.dugganusa.com/api/v1/feed-uniqueness).

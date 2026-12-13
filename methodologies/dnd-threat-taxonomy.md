@@ -1,5 +1,7 @@
 # Us vs The Horde: A D&D-Inspired Threat Intelligence Taxonomy
 
+> **Self-audit, December 13, 2026:** Dated snapshot. See the "Self-audit" section at the end. The original text is left as published.
+
 **The Temple of Elemental Evil Has Nothing on Our BlockedAssholes Table**
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17810099-blue)](https://doi.org/10.5281/zenodo.17810099)
@@ -372,3 +374,12 @@ P. Duggan, "Us vs The Horde: A D&D-Inspired Threat Intelligence Taxonomy," Dugga
 🐉 98 OTX Pulses | 16,000+ IOCs | 1,422 Named Threats
 
 [![ORCID](https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png)](https://orcid.org/0009-0001-0628-9963) https://orcid.org/0009-0001-0628-9963
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **"1,422 blocked IPs, 243 Divine tier"** describes December 2025 and no snapshot of the split was kept. The `blocked` index held 32,217 records on December 13, 2026; the tier split has not been recomputed.
+2. Scores were built from third-party reputation services; "Divine tier = nation-state" is a scoring label, not demonstrated attribution.

@@ -1,5 +1,7 @@
 # Threat Actor Attribution at Scale: Pattern Detection in 305 Blocked IPs
 
+> **Self-audit, December 13, 2026:** Dated snapshot; the dataset is no longer available and the attribution leaned on third-party scores. See the "Self-audit" section at the end. The original text is left as published.
+
 **Author:** Patrick Duggan, DugganUSA LLC
 **Date:** November 2, 2025
 **Version:** 1.0
@@ -552,3 +554,13 @@ ORDER BY ip_count DESC, avg_abuse DESC;
 **Cost to produce:** $0 (automation)
 **Cost to access:** $0 (free forever)
 **Value:** Help the planet find threat actors in their logs
+
+---
+
+## Self-audit (December 13, 2026)
+
+A full audit of this repository re-checked every headline claim against live data and the repository's own text.
+
+1. **The 305-IP dataset cannot be re-checked.** It came from the security.dugganusa.com service, retired on 2026-12-12, and no snapshot was kept in this repository. Every number in this paper is a dated snapshot.
+2. **Attribution here rests largely on AbuseIPDB scores**, a third party's data that we now cite only and do not use as our own verdict. A shared /24 is adjacency, not proof of common control.
+3. **"90%+ confidence"** was asserted, not measured against a validation set.
