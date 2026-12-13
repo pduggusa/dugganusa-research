@@ -20,7 +20,7 @@
 
 ## Built With Claude Code (Anthropic)
 
-This research was conducted, documented, and consolidated using **[Claude Code](https://claude.ai/code)** - Anthropic's agentic AI CLI running **Claude Opus 4.6** (`claude-opus-4-6`).
+This research was conducted, documented, and consolidated using **[Claude Code](https://claude.ai/code)** - Anthropic's agentic AI CLI running Claude models from Claude Opus 4.5 through **Claude Opus 5.5** (`claude-opus-5-5`).
 
 The research pipeline:
 
@@ -29,7 +29,7 @@ The research pipeline:
 - **Production infrastructure** - Automated daily threat scanning, STIX 2.1 feed generation, Judge Dredd 6D compliance verification
 - **Epistemic discipline** - 95% confidence caps, honest failure reporting, democratic sharing philosophy
 
-**Platform:** Claude Code CLI + Claude Opus 4.5
+**Platform:** Claude Code CLI + Claude Opus (4.5 through 5.5)
 **Methodology:** Human-AI collaboration with autonomous multi-agent research sweeps
 **Infrastructure:** Azure Container Apps, Cloudflare, STIX/TAXII feeds
 
@@ -72,7 +72,7 @@ Production-tested on 1,500+ blocked IPs with 94.04% precision after curation.
 | [Story Density Analyzer (120.9 Ratio)](./methodologies/story-density-analyzer.md) | Quantified engagement in technical writing | 8m 26s avg session, 0.3% bounce |
 | [PsyOps Detection Framework](./methodologies/psyops-detection-framework.md) | 20-point manipulation scoring | 95% confidence cap |
 | [Convergent Evolution Metrics](./methodologies/factorial-validation-8d.md) | 8D validation with factorial strength | 40,320x cross-validation |
-| [Interstellar Engineering Analysis v1.3](./methodologies/interstellar-engineering-analysis.md) | Engineering-first methodology for ISO assessment | 3I/ATLAS: 29+ anomalies, 7 predictions, JUICE data integrated. **17 days to Jupiter test.** |
+| [Interstellar Engineering Analysis v1.4](./methodologies/interstellar-engineering-analysis.md) | Engineering-first methodology for ISO assessment | 3I/ATLAS: 7 falsifiable Jupiter predictions. **Scored Dec 13, 2026 (v1.4): 0 confirmed, 1 falsified, 6 unconfirmed. Did not meet its own bar.** |
 | [The CERN Method: Signal Detection at Scale](./methodologies/cern-signal-detection-at-scale.md) | CERN pipeline applied to intelligence analysis, Ma'at Standard | 7.4M docs, 95% confidence cap |
 
 ### Case Studies (Supporting Evidence)

@@ -3,8 +3,8 @@
 **Author:** Patrick Duggan
 **ORCID:** [0009-0001-0628-9963](https://orcid.org/0009-0001-0628-9963)
 **Affiliation:** DugganUSA LLC, Minnesota
-**Date:** January 27, 2026 (v1.0), February 22, 2026 (v1.1), February 24, 2026 (v1.2), February 27, 2026 (v1.3)
-**Version:** 1.3
+**Date:** January 27, 2026 (v1.0), February 22, 2026 (v1.1), February 24, 2026 (v1.2), February 27, 2026 (v1.3), December 13, 2026 (v1.4: outcome scorecard)
+**Version:** 1.4
 **License:** CC BY 4.0
 
 ---
@@ -578,6 +578,35 @@ The Ni/Fe ratio has converged toward solar system comet values. Two interpretati
 | Engineering | Outer shell repair (nickel-rich, §3.1 Layer 1) completed perihelion maintenance pass. Post-repair outgassing comes from water shield layers (§3.1 Layer 4) with different chemistry. The convergence IS the repair completing — you stop seeing repair debris once repairs are done |
 
 The engineering interpretation predicted this convergence: §3.2 stated the nickel vapor signature is the "LEAST critical repair system." If outer shell repair is episodic and solar-activated, the nickel signature should appear at perihelion and fade as the object moves outbound. This is exactly what is observed.
+
+---
+
+### 9.9 Outcome Scorecard: The Seven Jupiter Predictions *(New in v1.4, December 13, 2026)*
+
+The deadlines in §9.5 ran from March 16 to May 15, 2026. This scorecard should have been published in May. It is late, and that is our miss. Everything above this section is left as it was written; the predictions are scored here against their own falsification criteria, using the public sources we could find on December 13, 2026.
+
+| # | Prediction (confidence) | What the public record shows | Verdict |
+|---|---|---|---|
+| 1 | Closest approach < 53.56M km (70%) | JPL Horizons' last pre-encounter forecast: 53.587 ± 0.045M km, slightly outside the Hill radius | **Not met.** Not falsified either: the stated falsification line was > 53.6M km, so the prediction was framed with a gap between success and failure |
+| 2 | Second non-gravitational acceleration, Mar 2-30 (60%) | No report of a second event found | **Unconfirmed** |
+| 3 | Outgassing increases near Jupiter (75%) | No April 2026 production-rate data found; Loeb's posts describe the object as fading | **Unconfirmed, leaning falsified** |
+| 4 | Jet geometry changes by Apr 30 (55%) | No Hubble or JWST jet-geometry result found | **Unconfirmed** |
+| 5 | Parker images withheld before Mar 16 (85%) | NASA and NRL published WISPR images and movies on December 19, 2025, before this prediction was written; the v1.3 "partially confirmed" read a calibration delay as withholding | **Falsified** |
+| 6 | Post-Jupiter path deviates from gravity-only (50%) | No post-encounter orbit solution found either way | **Unconfirmed** |
+| 7 | Loeb upgrades to Rank 5 (55%) | On March 10, 2026 Loeb wrote he would lower the rank to 3 if nothing unusual happened at Jupiter; one undated press report cites rank 6 | **Unresolved, leaning falsified** |
+
+**Score: 0 confirmed, 1 falsified, 6 without supporting evidence found.** §9.5 set "compelling" at 4 of 7. The engineering hypothesis did not meet its own bar.
+
+What we learned, for the method rather than the object:
+
+1. **A prediction needs a scoring date in the calendar, not just a deadline in the text.** Seven deadlines passed unscored for seven months.
+2. **No gap between success and failure.** Prediction 1 could be neither right nor wrong at 53.587M km. Every falsification criterion should be the exact complement of its prediction.
+3. **Check the premise before predicting.** Prediction 5 assumed images were unreleased when preliminary images were already public.
+4. **"Consistent with" is not confirmation.** The pre-encounter scorecard (§9.1, 8 of 8 "consistent") counted compatibility as validation. Only the falsifiable predictions were a test, and they are the part that failed.
+
+This scorecard is limited to what public searches surfaced. If post-encounter observations confirm any prediction, it will be re-scored here, with the source.
+
+Sources: JPL forecast as reported by Loeb and others (avi-loeb.medium.com, March 2026); NASA, "NASA's Parker Solar Probe Observes Interstellar Comet 3I/ATLAS" (science.nasa.gov, December 19, 2025); NRL WISPR team (wispr.nrl.navy.mil/wispr-3I-ATLAS); Loeb, "Q&A About 3I/ATLAS a Week Before Its Closest Approach to Jupiter" (March 10, 2026); Spada et al., arXiv:2603.00782.
 
 ---
 

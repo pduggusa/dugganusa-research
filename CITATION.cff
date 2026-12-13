@@ -17,9 +17,13 @@ abstract: >-
   compliance-as-code frameworks, novel methodologies for predictive
   threat intelligence, engineering-first interstellar object analysis,
   and CERN-derived signal detection methodology applied to 7.4M-document
-  intelligence analysis. All research is evidence-backed with production
-  validation including 9 GitHub Security disclosures, 894K+ indicators,
-  88.9% novel detection rate, and 275+ STIX consumers in 46 countries.
+  intelligence analysis, plus an open label set for threat-feed provenance
+  (Indicator Labels v1.0). Production validation as of 2026-12-13: 2.41M
+  indicators and 49.4M documents across 89 indexes (live at
+  analytics.dugganusa.com/api/v1/search/stats), feed uniqueness against
+  ThreatFox measured weekly (/api/v1/feed-uniqueness), and 9 GitHub
+  Security disclosures. Falsifiable predictions are scored in public,
+  including the ones that failed (3I/ATLAS, v1.4).
 keywords:
   - threat-intelligence
   - supply-chain-security
@@ -32,8 +36,8 @@ keywords:
   - predictive-security
   - left-of-boom
 license: CC-BY-4.0
-version: "2.11.0"
-date-released: "2026-12-12"
+version: "2.12.0"
+date-released: "2026-12-13"
 doi: "10.5281/zenodo.17810099"
 identifiers:
   - type: doi
