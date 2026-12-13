@@ -67,6 +67,7 @@ Production-tested on 1,500+ blocked IPs with 94.04% precision after curation.
 
 | Framework | Innovation | Validation |
 |-----------|------------|------------|
+| [Indicator Labels v1.0](./methodologies/indicator-labels.md) | Open label set for threat-feed provenance: lane, exact vs range, origin, two clocks; explicit "unknown" in every set | In production in the DugganUSA feed and Sentinel/Defender cases (2026-12-13) |
 | [D&D Threat Taxonomy](./methodologies/dnd-threat-taxonomy.md) | Gamified threat classification (CR 0-30+) | 1,422 IPs, 243 Divine-tier |
 | [Story Density Analyzer (120.9 Ratio)](./methodologies/story-density-analyzer.md) | Quantified engagement in technical writing | 8m 26s avg session, 0.3% bounce |
 | [PsyOps Detection Framework](./methodologies/psyops-detection-framework.md) | 20-point manipulation scoring | 95% confidence cap |
