@@ -79,6 +79,8 @@ Two design choices came from measurement, not preference:
 1. **Extension plus tag, not custom properties.** In our own Microsoft Sentinel workspace on 2026-12-13, the ThreatIntelIndicators import kept a STIX object's `extensions` (Microsoft's own indicators carry one) and dropped every custom `x_` property. None of ours survived. The tag is the fallback for any consumer that drops extensions as well.
 2. **No forced re-import.** A new field would otherwise change the version of 118K indicators and bill every customer's ingestion for it. The labels are excluded from the material fingerprint that decides `modified`, so they reach a client with the indicator's next real change. Until then a hunting query reads the indicator as `unlabelled`: unknown, never clean.
 
+**Validation.** A collection page produced by the production code, with one indicator in each lane, passes the OASIS STIX 2.1 validator (`stix2-validator` 3.2.0) in `--strict` mode. Getting there meant declaring our older `x_dugganusa_*` properties through a second, `toplevel-property-extension` definition instead of leaving them as bare custom properties, which STIX 2.1 discourages. The extension-definition's schema reference carries the file's SHA-256, and schema versions are immutable.
+
 The public Sentinel and Defender content (hunting queries, analytic rules, Defender custom detections) returns `Provenance` and `Origin` columns, with two settings (`lanes`, `skip_shared_egress`). Nothing is filtered by default.
 
 ## 4. Lineage and acknowledgement
