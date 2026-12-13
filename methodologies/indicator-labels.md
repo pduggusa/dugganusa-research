@@ -2,10 +2,12 @@
 
 **Authors:** Patrick Duggan (DugganUSA LLC)
 **Date:** December 13, 2026
-**Version:** 1.0
+**Version:** 1.1 (machine-readable: STIX 2.1 extension + JSON Schema). 1.0: the label set.
 **Status:** Published specification
 **License:** CC BY 4.0
 **Canonical home:** https://docs.dugganusa.com/reference/indicator-labels/
+**Schema:** https://docs.dugganusa.com/schemas/indicator-labels-1.1.json
+**STIX extension:** `extension-definition--fcd19ca0-463f-48cd-850e-446e7431aa23`
 
 ## Abstract
 
@@ -68,6 +70,17 @@ An early-sighting claim requires either a first-party (`observed`) record whose 
 
 In production as of 2026-12-13: the provenance legend in every Sentinel/Defender case our playbooks write; exact and range results and provenance basis in the lookup APIs; the origin column on CSV feed pulls with `?origin=1`; confidence capped at 95 on the TAXII collection; revocation through TAXII. Interface details are on the canonical page.
 
+### 3.1 Version 1.1: the labels on the wire
+
+Version 1.1 makes the set machine-readable. Each indicator in the TAXII collection carries a STIX 2.1 property extension: `provenance`, `match`, `origin` (addresses only), `source`, `source_date` (when the record carries it) and `ingest_date`. The collection serves the matching `extension-definition`. A plain label, `dusa-provenance:<lane>`, rides alongside it. The CSV lanes take `?labels=1` for a `provenance` column. Every surface reads one lane decision, so the lookup, the feed and the case notes cannot disagree.
+
+Two design choices came from measurement, not preference:
+
+1. **Extension plus tag, not custom properties.** In our own Microsoft Sentinel workspace on 2026-12-13, the ThreatIntelIndicators import kept a STIX object's `extensions` (Microsoft's own indicators carry one) and dropped every custom `x_` property. None of ours survived. The tag is the fallback for any consumer that drops extensions as well.
+2. **No forced re-import.** A new field would otherwise change the version of 118K indicators and bill every customer's ingestion for it. The labels are excluded from the material fingerprint that decides `modified`, so they reach a client with the indicator's next real change. Until then a hunting query reads the indicator as `unlabelled`: unknown, never clean.
+
+The public Sentinel and Defender content (hunting queries, analytic rules, Defender custom detections) returns `Provenance` and `Origin` columns, with two settings (`lanes`, `skip_shared_egress`). Nothing is filtered by default.
+
 ## 4. Lineage and acknowledgement
 
 The primitives are precedented. Provenance follows the W3C PROV distinction between generation and attribution; the indicator format and revocation semantics are STIX 2.1. "Exact versus range" and "origin" came from errors we made and corrected in public. The way this specification is published (versioned, append-only, openly licensed, citable) follows the Weft Schema by Cleansheet (https://weftgraph.org), which did the same for healthcare.
@@ -78,4 +91,4 @@ Append-only: labels may be added or marked deprecated, never silently removed or
 
 ## How to cite
 
-> Duggan, P. *DugganUSA Indicator Labels, version 1.0.* DugganUSA LLC, 2026. In: DugganUSA Threat Intelligence Research, https://doi.org/10.5281/zenodo.17810099
+> Duggan, P. *DugganUSA Indicator Labels, version 1.1.* DugganUSA LLC, 2026. In: DugganUSA Threat Intelligence Research, https://doi.org/10.5281/zenodo.17810099
