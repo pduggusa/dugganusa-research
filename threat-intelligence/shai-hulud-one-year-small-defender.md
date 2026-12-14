@@ -8,7 +8,7 @@
 
 ## Abstract
 
-Between late 2025 and October 2026 the Shai-Hulud family of self-propagating npm worms went through at least seven waves. The family grew from install-time credential theft that republishes the maintainer's packages, to attacks that publish through a project's own trusted build pipeline with valid provenance. It ended up planting and stealing the configuration of AI coding agents (Claude Code, Cursor, Windsurf, Kiro, Zed). We covered the family in about twenty posts. This paper rebuilds that coverage under one rule: **the date a record entered our index is not the date anyone observed the threat.** Applied to our own record, the rule leaves **two substantive first-party contributions**: a resolution of the campaign's IPFS payload host, and a correction to a public malicious-package database. It also finds **nine published claims of being first or ahead that do not hold**; when this paper was drafted, one carried a correction. Everything else we published was the work of other researchers, whom we name: we redistributed it, analysed it, or ingested it. We publish the audit with the technical history, because a small defender's main value in a campaign like this is fast, honest redistribution, and we spent part of the year claiming more than that.
+Between late 2025 and October 2026 the Shai-Hulud family of self-propagating npm worms went through at least seven waves. The family grew from install-time credential theft that republishes the maintainer's packages, to attacks that publish through a project's own trusted build pipeline with valid provenance. It ended up planting and stealing the configuration of AI coding agents (Claude Code, Cursor, Windsurf, Kiro, Zed). We covered the family in about twenty posts. This paper rebuilds that coverage under one rule: **the date a record entered our index is not the date anyone observed the threat.** Applied to our own record, the rule leaves **two substantive first-party contributions**: a resolution of the campaign's IPFS payload host, and a correction to a public malicious-package database. It also finds **nine published claims of being first or ahead that do not hold**; when this paper was drafted, one carried a correction; all now do (§8). Everything else we published was the work of other researchers, whom we name: we redistributed it, analysed it, or ingested it. We publish the audit with the technical history, because a small defender's main value in a campaign like this is fast, honest redistribution, and we spent part of the year claiming more than that.
 
 ## 1. Why a small defender's view
 
@@ -99,7 +99,7 @@ None of those needs a priority claim, and the priority claims are what failed.
 
 ## 8. Corrections this paper requires
 
-Version 1.0 is not final until the posts in §5 carry dated correction notes. Each note goes at the top of its post, and the original text stays readable.
+Done 2026-12-13: every post in §5 (ten posts, since the Megalodon claims sit on two) now carries a dated correction note at the top, with the original text left readable underneath. Each was checked by read-back: the slug and first-published date are unchanged, the note comes first, and the post is otherwise untouched. The May 12 post now carries two notes, the 2026-11-24 correction and this one.
 
 ## 9. Predictions
 
