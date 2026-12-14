@@ -47,6 +47,7 @@ Every paper below exists in this repository. Its **standing** comes from the sel
 | [Threat Actor Attribution at Scale](./threat-intelligence/threat-actor-attribution-at-scale.md) | Dated snapshot; dataset retired with its service, attribution leaned on third-party scores |
 | [Automated Threat Intelligence Architecture](./threat-intelligence/automated-threat-intelligence-architecture.md) | Historical: describes a system retired 2026-12-12 |
 | [Daily report, 2025-12-04](./threat-intelligence/daily-reports/2025-12-04-volley.md) | Severity breakdown does not add up (162 vs 128) |
+| [Ahead of KEV Is Not Ahead of the Public](./threat-intelligence/ahead-of-kev-is-not-ahead-of-the-public.md) | New 2026-12-14: five of our own lead claims refuted and corrected; four rules that now gate every lead claim |
 
 ### Detection Rules
 
@@ -64,6 +65,7 @@ Every paper below exists in this repository. Its **standing** comes from the sel
 
 | Framework | Standing |
 |-----------|----------|
+| [Edge Decoys Feeding a Public Blocklist](./methodologies/edge-decoys-to-public-blocklist.md) | New 2026-12-14: dated method note; decoy trips published at confidence 95; cannot tell a model from a person |
 | [Measuring Revisions to a Government Document Release](./methodologies/measuring-revisions-to-a-government-document-release.md) | **Holds.** Denominators, Wilson intervals, dated copy. The model for the rest |
 | [Indicator Labels v1.0](./methodologies/indicator-labels.md) | Specification, in production (canonical page on docs.dugganusa.com) |
 | [PreCrime for Security](./methodologies/precrime-security-methodology.md) | **Headline claim corrected (v2.2).** The "novel" C2s came from ThreatFox; ethical argument holds |
@@ -112,6 +114,7 @@ Every headline claim was re-checked against live data, public records and the pa
 | 3I/ATLAS: 4 of 7 predictions = compelling | Interstellar | **Not met** | 0 confirmed; scored in full 2026-12-13 (see the predictions ledger) |
 | Revisions: 20/521 = 3.8% (Wilson 2.5 to 5.9%) | Revisions | Holds | Arithmetic and method re-checked |
 | Rule false-positive rates under 1% to 20% | Rules | Holds | Match the live API |
+| Five lead claims (Cisco FMC, Kemp, three Cyber Av3ngers posts) | Blog | **Refuted 2026-12-14** | Compared with KEV, not the earliest public PoC; a copied third-party "first seen". See the new paper |
 
 What we changed because of it: every figure in this README now carries a date and a live endpoint, predictions get a scoring date when they ship, and an ingest timestamp is never presented as a detection date.
 
@@ -126,6 +129,10 @@ What we changed because of it: every figure in this README now carries a date an
 - **Papers in this repository:** 17 (13 methodology and threat-intelligence papers, 1 compliance paper, 1 detection-rule set, 1 daily report, 1 specification)
 
 ---
+
+## Support this work
+
+The research is free and stays free. If it is useful to you, the feed that pays for it is at https://analytics.dugganusa.com/pricing (free key, Pro, Enterprise, and DUSA for Microsoft Defender in Azure Marketplace).
 
 ## Citation
 
