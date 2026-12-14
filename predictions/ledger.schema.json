@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/pduggusa/dugganusa-research/blob/main/predictions/ledger.schema.json",
+  "title": "DugganUSA predictions ledger event",
+  "description": "One line of predictions/ledger.jsonl. Append-only: a prediction is stated once; its outcome is a later 'score' event. Nothing is edited or removed. A rescoring is a new 'score' event whose 'supersedes' names the earlier one.",
+  "oneOf": [
+    {
+      "title": "prediction",
+      "type": "object",
+      "required": ["event", "id", "paper", "locator", "quote", "made_on", "resolves_by", "resolves_by_basis", "how_to_score"],
+      "properties": {
+        "event": { "const": "prediction" },
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,79}$" },
+        "paper": { "type": "string", "description": "Repo-relative path of the paper that made it." },
+        "locator": { "type": "string" },
+        "quote": { "type": "string", "maxLength": 400, "description": "The sentence as published." },
+        "made_on": { "type": "string", "format": "date" },
+        "resolves_by": { "type": "string", "format": "date" },
+        "resolves_by_basis": { "enum": ["stated", "proposed"], "description": "stated: the paper gave the date. proposed: added when the ledger was built, because the paper gave none." },
+        "how_to_score": { "type": "string", "description": "The observable or data source that settles it." },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    {
+      "title": "score",
+      "type": "object",
+      "required": ["event", "id", "status", "scored_on", "evidence"],
+      "properties": {
+        "event": { "const": "score" },
+        "id": { "type": "string", "description": "The prediction id being scored." },
+        "status": { "enum": ["confirmed", "falsified", "partial", "unscorable", "open-extended"], "description": "open-extended: not yet decidable; a new resolves_by is given and the reason recorded." },
+        "scored_on": { "type": "string", "format": "date" },
+        "evidence": { "type": "string", "description": "What settled it, with a link or a reproducible query." },
+        "new_resolves_by": { "type": "string", "format": "date", "description": "Required for open-extended." },
+        "supersedes": { "type": "string", "description": "scored_on of an earlier score event for this id that this one replaces." },
+        "scored_by": { "type": "string" }
+      },
+      "additionalProperties": false
+    }
+  ]
+}
