@@ -31,14 +31,12 @@ from the papers' own text: scorecards, corrections and the v2.13.0 self-audit.
 |---|---|---|---|
 | `interstellar-p1-closest-approach-tightens` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | unscorable |
 | `interstellar-p5-parker-images-withheld` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | falsified |
-| `interstellar-v10-hill-radius-targeting` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | open **(overdue)** |
-| `interstellar-v10-daughter-objects` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | open **(overdue)** |
-| `interstellar-v10-trajectory-adjustment` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | open **(overdue)** |
-| `interstellar-p2-second-nga-event` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-30 | open **(overdue)** |
-| `interstellar-p3-outgassing-increases` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-04-15 | open **(overdue)** |
-| `interstellar-p4-jet-geometry-changes` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-04-30 | open **(overdue)** |
-| `interstellar-p6-non-gravitational-exit` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-05-15 | open **(overdue)** |
-| `interstellar-p7-loeb-rank-5` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-05-15 | open **(overdue)** |
+| `interstellar-v10-hill-radius-targeting` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | falsified |
+| `interstellar-v10-daughter-objects` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | falsified |
+| `interstellar-v10-trajectory-adjustment` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-16 | falsified |
+| `interstellar-p2-second-nga-event` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-03-30 | falsified |
+| `interstellar-p6-non-gravitational-exit` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-05-15 | partial |
+| `interstellar-p7-loeb-rank-5` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-05-15 | falsified |
 | `interstellar-juno-information-management` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-05-15 | unscorable |
 | `interstellar-v10-jet-120-thrust-geometry` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-05-15 (proposed) | unscorable |
 | `interstellar-v10-spin-up-mode-switching` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2026-05-15 (proposed) | unscorable |
@@ -60,6 +58,8 @@ from the papers' own text: scorecards, corrections and the v2.13.0 self-audit.
 | `psyops-fpr-under-10pct` | [psyops-detection-framework](../methodologies/psyops-detection-framework.md) | 2027-06-30 (proposed) | open |
 | `psyops-posts-hit-120-9` | [psyops-detection-framework](../methodologies/psyops-detection-framework.md) | 2027-06-30 (proposed) | open |
 | `dnd-reduces-cognitive-load` | [dnd-threat-taxonomy](../methodologies/dnd-threat-taxonomy.md) | 2027-06-30 (proposed) | open |
+| `interstellar-p3-outgassing-increases` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2027-06-30 | open |
+| `interstellar-p4-jet-geometry-changes` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2027-06-30 | open |
 | `interstellar-juice-pep-metallic-nanoparticles` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2027-06-30 (proposed) | open |
 | `qec-bloom-retires-70-80pct` | [bloom-markov-syndrome-prefilter-qec](../methodologies/bloom-markov-syndrome-prefilter-qec.md) | 2027-12-31 (proposed) | open |
 | `qec-deep-decoder-residual-5pct` | [bloom-markov-syndrome-prefilter-qec](../methodologies/bloom-markov-syndrome-prefilter-qec.md) | 2027-12-31 (proposed) | open |

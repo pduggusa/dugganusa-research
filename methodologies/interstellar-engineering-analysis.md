@@ -4,7 +4,7 @@
 **ORCID:** [0009-0001-0628-9963](https://orcid.org/0009-0001-0628-9963)
 **Affiliation:** DugganUSA LLC, Minnesota
 **Date:** January 27, 2026 (v1.0), February 22, 2026 (v1.1), February 24, 2026 (v1.2), February 27, 2026 (v1.3), December 13, 2026 (v1.4: outcome scorecard)
-**Version:** 1.4
+**Version:** 1.5 (December 13, 2026: §9.10, post-encounter scoring from the predictions ledger; §4.2 table correction). 1.4
 **License:** CC BY 4.0
 
 ---
@@ -157,7 +157,7 @@ The period-sum relationship (2.9 + 4.3 = 7.2) is consistent with attitude preces
 | Target | Distance | Precision |
 |--------|----------|-----------|
 | Earth Hill radius | 1.5M km | 1 in 27,000 |
-| Jupiter Hill radius | 53.502M km | **53.445M km approach confirmed by JPL** (March 16, 2026) |
+| Jupiter Hill radius | 53.502M km | **53.445M km approach confirmed by JPL** (March 16, 2026) *[Corrected v1.5: wrong. JPL's post-encounter solution 55 gives 53.604M km, about 102,000 km outside the Hill radius. See §9.10.]* |
 
 Sequential Hill radius targeting suggests navigation, not chance.
 
@@ -609,6 +609,23 @@ This scorecard is limited to what public searches surfaced. If post-encounter ob
 Sources: JPL forecast as reported by Loeb and others (avi-loeb.medium.com, March 2026); NASA, "NASA's Parker Solar Probe Observes Interstellar Comet 3I/ATLAS" (science.nasa.gov, December 19, 2025); NRL WISPR team (wispr.nrl.navy.mil/wispr-3I-ATLAS); Loeb, "Q&A About 3I/ATLAS a Week Before Its Closest Approach to Jupiter" (March 10, 2026); Spada et al., arXiv:2603.00782.
 
 ---
+
+### 9.10 Post-Encounter Scoring *(New in v1.5, December 13, 2026)*
+
+§9.9 left five predictions "unconfirmed" past their deadlines. The predictions ledger (`predictions/ledger.jsonl`) flagged them as overdue, and they are now scored against post-encounter sources. The original text above is left as published.
+
+| Prediction | Verdict | Evidence |
+|---|---|---|
+| 2: NGA event within 14 days | **Falsified** | Constant non-gravitational parameters fit astrometry across the encounter with no systematic residuals (Królikowska, Spada & Dones, arXiv:2610.38485); JPL solution 55 fits a smooth model through October 2026. No event was reported. |
+| 3: outgassing increases | Open, extended to 2027-06-30 | No production rate for March–April 2026 has been published. Indirect evidence (outbound dust decline, Bolin et al., arXiv:2610.32972) points against it. |
+| 4: jet configuration changes | Open, extended to 2027-06-30 | No post-encounter jet analysis has been published. |
+| 6: non-gravitational exit | **Partial** | A non-gravitational acceleration is clearly required, but it is the same smooth outgassing term measured in 2025, not a deviation arising at Jupiter. |
+| 7: Loeb Rank 5 | **Falsified** | After the encounter, Loeb kept 3I/ATLAS at Level 4 (Medium, April 23, 2026). |
+| v1.0: precise Hill radius targeting | **Falsified** | JPL solution 55: closest approach 0.35832 au (about 53.604M km, ±1,100 km), about 102,000 km outside the 53.502M km Hill radius. Successive solutions moved away from the claim. |
+| v1.0: daughter objects | **Falsified** | No fragment or companion was reported by any observer; the single-body orbit fits cleanly. |
+| v1.0: trajectory adjustment at boundary | **Falsified** | No change at the boundary in any orbit solution, and the approach was not at the boundary. |
+
+Running total for this paper, all predictions in the ledger: none confirmed. The engineering hypothesis made dated claims, the observations came in, and the claims failed. That is the result, and it stays published.
 
 ## 10. Priority Timestamps
 
