@@ -68,7 +68,7 @@ Every paper below exists in this repository. Its **standing** comes from the sel
 | [Indicator Labels v1.0](./methodologies/indicator-labels.md) | Specification, in production (canonical page on docs.dugganusa.com) |
 | [PreCrime for Security](./methodologies/precrime-security-methodology.md) | **Headline claim corrected (v2.2).** The "novel" C2s came from ThreatFox; ethical argument holds |
 | [Convergent Evolution Metrics (8D)](./methodologies/factorial-validation-8d.md) | **"40,320x" withdrawn** (permutations are not evidence); "95% confirmation" unverified |
-| [Interstellar Engineering Analysis v1.4](./methodologies/interstellar-engineering-analysis.md) | 7 predictions scored: 0 confirmed, 1 falsified, 6 unconfirmed. Did not meet its own bar |
+| [Interstellar Engineering Analysis v1.5](./methodologies/interstellar-engineering-analysis.md) | Post-encounter scoring (§9.10): five predictions falsified, one partial, two extended to 2027-06-30; a JPL-confirmation claim marked wrong in place. Did not meet its own bar |
 | [Markov Novelty Classification (second stage)](./methodologies/markov-novelty-classification-second-stage.md) | Runs in production; corpus figures are dated; FPGA latency is design arithmetic |
 | [Bloom Filter Novelty Trigger (L1)](./methodologies/bloom-filter-novelty-trigger-l1.md) | Honest survey; hardware figures from vendor literature; nothing built |
 | [Bloom-Markov Syndrome Prefilter (QEC)](./methodologies/bloom-markov-syndrome-prefilter-qec.md) | Honest survey and argument; nothing built |
@@ -82,7 +82,7 @@ Every paper below exists in this repository. Its **standing** comes from the sel
 
 Earlier versions of this README listed these as "Ready" or "Published". None was ever committed to this repository. They are candidates, not papers:
 
-- Shai-Hulud V2: Self-Propagating npm Worm Analysis (a blog analysis exists; no paper)
+- [One Year of Shai-Hulud from a Small Defender](./threat-intelligence/shai-hulud-one-year-small-defender.md) — **draft v0.9**: two first-party contributions, nine of our own priority claims refuted and corrected; vendor figures not yet checked against each primary source
 - FDA 510(k) compliance-as-code
 - Case studies: Canada residential proxy investigation; Singapore health monitoring; Pattern 28 TLS honeypot (a documented failure)
 
@@ -108,12 +108,14 @@ Every headline claim was re-checked against live data, public records and the pa
 | 1,422 IPs, 243 Divine tier | D&D | Dated snapshot | No saved split |
 | 8m 26s session, 0.3% bounce | Story density | Unverifiable | No analytics record |
 | 94.04% precision after curation | Rules | Unverifiable | No evaluation set |
-| 7.4M documents | CERN | Stale | 49.4M on 2026-12-13 |
-| 3I/ATLAS: 4 of 7 predictions = compelling | Interstellar | **Not met** | 0 confirmed, 1 falsified, 6 unconfirmed |
+| 7.4M documents | CERN | Stale | 49.4M on 2026-12-14 |
+| 3I/ATLAS: 4 of 7 predictions = compelling | Interstellar | **Not met** | 0 confirmed; scored in full 2026-12-13 (see the predictions ledger) |
 | Revisions: 20/521 = 3.8% (Wilson 2.5 to 5.9%) | Revisions | Holds | Arithmetic and method re-checked |
 | Rule false-positive rates under 1% to 20% | Rules | Holds | Match the live API |
 
 What we changed because of it: every figure in this README now carries a date and a live endpoint, predictions get a scoring date when they ship, and an ingest timestamp is never presented as a detection date.
+
+**Predictions ledger:** every dated prediction in these papers, append-only, with its scoring method and verdict: [predictions/](./predictions/). Falsified predictions stay published as falsified.
 
 ---
 
