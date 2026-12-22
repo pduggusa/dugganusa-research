@@ -65,6 +65,7 @@ Every paper below exists in this repository. Its **standing** comes from the sel
 
 | Framework | Standing |
 |-----------|----------|
+| [Did We See the AI Attackers First? A Pre-Registered Audit](./methodologies/preregistered-lead-claim-audit.md) | New 2026-12-22: pre-registered, adversarial, receipts only. **Partly holds:** looking early (2025-11-06), one weak observation, not first |
 | [Edge Decoys Feeding a Public Blocklist](./methodologies/edge-decoys-to-public-blocklist.md) | New 2026-12-14: dated method note; decoy trips published at confidence 95; cannot tell a model from a person |
 | [Measuring Revisions to a Government Document Release](./methodologies/measuring-revisions-to-a-government-document-release.md) | **Holds.** Denominators, Wilson intervals, dated copy. The model for the rest |
 | [Indicator Labels v1.0](./methodologies/indicator-labels.md) | Specification, in production (canonical page on docs.dugganusa.com) |
