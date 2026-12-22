@@ -18,8 +18,8 @@ abstract: >-
   threat intelligence, engineering-first interstellar object analysis,
   and CERN-derived signal detection methodology applied to 7.4M-document
   intelligence analysis, plus an open label set for threat-feed provenance
-  (Indicator Labels v1.0). Production validation as of 2026-12-13: 2.41M
-  indicators and 49.4M documents across 89 indexes (live at
+  (Indicator Labels v1.0). Production validation as of 2026-12-22: 2.50M
+  indicators and 34.0M documents across 89 indexes (live at
   analytics.dugganusa.com/api/v1/search/stats), feed uniqueness against
   ThreatFox measured weekly (/api/v1/feed-uniqueness), and 9 GitHub
   Security disclosures. Falsifiable predictions are scored in public,
@@ -36,8 +36,8 @@ keywords:
   - predictive-security
   - left-of-boom
 license: CC-BY-4.0
-version: "2.15.0"
-date-released: "2026-12-14"
+version: "2.16.0"
+date-released: "2026-12-22"
 doi: "10.5281/zenodo.17810099"
 identifiers:
   - type: doi

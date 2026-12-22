@@ -111,7 +111,7 @@ Every headline claim was re-checked against live data, public records and the pa
 | 1,422 IPs, 243 Divine tier | D&D | Dated snapshot | No saved split |
 | 8m 26s session, 0.3% bounce | Story density | Unverifiable | No analytics record |
 | 94.04% precision after curation | Rules | Unverifiable | No evaluation set |
-| 7.4M documents | CERN | Stale | 49.4M on 2026-12-14 |
+| 7.4M documents | CERN | Stale | 34.0M on 2026-12-22 (down from 49.4M: 18M repeated daily copies of one registry deleted 2026-12-17) |
 | 3I/ATLAS: 4 of 7 predictions = compelling | Interstellar | **Not met** | 0 confirmed; scored in full 2026-12-13 (see the predictions ledger) |
 | Revisions: 20/521 = 3.8% (Wilson 2.5 to 5.9%) | Revisions | Holds | Arithmetic and method re-checked |
 | Rule false-positive rates under 1% to 20% | Rules | Holds | Match the live API |
@@ -125,7 +125,7 @@ What we changed because of it: every figure in this README now carries a date an
 
 ## Current Figures (December 13, 2026)
 
-- **Corpus:** 49.4M documents across 89 indexes, 2.41M indicators (live: https://analytics.dugganusa.com/api/v1/search/stats)
+- **Corpus:** 34.0M documents across 89 indexes, 2.50M indicators (2026-12-22) (live: https://analytics.dugganusa.com/api/v1/search/stats)
 - **Feed uniqueness against ThreatFox:** measured weekly by stratum with sample sizes (live: https://analytics.dugganusa.com/api/v1/feed-uniqueness). On 2026-12-13 the GitHub Hunt stratum was 100 of 100 sampled records not in ThreatFox
 - **Papers in this repository:** 17 (13 methodology and threat-intelligence papers, 1 compliance paper, 1 detection-rule set, 1 daily report, 1 specification)
 
