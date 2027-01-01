@@ -13,7 +13,8 @@ We wanted to know which address blocks will later be named by a threat feed. Our
 against a pass mark written first. A different fact, that another block on the same network was already named, looks better
 and is **unproven**. Slicing by more dimensions runs out of data quickly. Blending all the dimensions at once avoids that, and
 on our data a blend of degree 8 did as well as degree 12. We have not shown that the blend predicts anything.
-Four predictions below are registered before the answer exists.
+A plain logistic regression did better than the blend on the same blocks, by a narrow margin.
+Five predictions below are registered before the answer exists.
 
 **We do not claim the mathematics is new.** Every piece has earlier work, listed at the end. We found no one using a
 degree-8 associative memory to vote on which address blocks get named next. We ran a few searches, not a literature review.
@@ -106,6 +107,19 @@ range -4.0 to 1.5). The gain flattens from about degree 7. But degree 8 was **no
 
 Raising a match to a power never changes which single memory is closest. Degree matters only when memories are blended.
 
+**Small learned models.** We then let four small models set the weights themselves. Same held-out networks, 98.75% ranges because there
+were four tries. All train on one processor with numpy alone.
+
+| Model | Over the plain average | Over degree 8 |
+|---|---|---|
+| Logistic regression | 41.9 (3.1 to 84.4) | 31.6 (1.6 to 62.1) |
+| Logistic regression with every pair | 34.1 (-1.1 to 72.9) | 23.8 (-1.9 to 51.2) |
+| Small neural net | 35.3 (-6.5 to 79.4) | 25.0 (-4.3 to 55.3) |
+| Memory with one learned weight per dimension | 8.3 (-17.0 to 31.6) | -2.0 (-11.9 to 6.7) |
+
+The simplest model is the only one that cleared zero, and only just, on blocks we had already studied. It is a lead, not a result. On made-up
+data with nothing in it, none of the four beat the average.
+
 ## 5. Eight Taylor terms, no clipping
 
 Eight Taylor terms of exp(z) are within 1% only from about -2.0 to +3.5. Used directly at sharpness 64 and 64 values, they recalled
@@ -137,17 +151,23 @@ private because it describes our sensors. Its SHA-256 is:
 
 `a68300249bf85f028e6ef74debdfb277da51b2e7fd8386d89f280cb3cdc50a5f`
 
-**Pass mark for all four:** at least 1.5 times, with the low end of a 97.5% range above 1, redrawing whole networks. Under 20 blocks on
+**Pass mark for all five:** at least 1.5 times, with the low end of a 97.5% range above 1, redrawing whole networks. Under 20 blocks on
 the yes side, or under 5 hits in total, is unknown. First look March 1, 2027 (952 windows over by then). Last look July 8, 2027 (all).
 
 - **A.** Blocks whose network already had a named block by day 7 will be named at least 1.5 times as often as the rest by July 8, 2027.
 - **B.** The same will hold when blocks are compared only inside the same kind of network, by July 8, 2027.
 - **C.** Among blocks no feed had named by January 1, 2027, those with a named neighbor will be named at least 1.5 times as often as the rest, compared inside the same month of window end, by July 8, 2027.
 - **D.** Among those same blocks, the fifth that a degree-8 memory votes highest will be named at least 1.5 times as often as the rest, compared inside the same month of window end, by July 8, 2027.
+- **E.** Among those same blocks, the fifth that a logistic regression rates highest will be named at least 1.5 times as often as the rest, compared inside the same month of window end, by July 8, 2027.
 
-**A and B are not fully blind.** We had seen their running count: 118 of 2,349 against 68 of 2,186, about 1.6 times. C and D cover
+**A and B are not fully blind.** We had seen their running count: 118 of 2,349 against 68 of 2,186, about 1.6 times. C, D and E cover
 only the 4,349 blocks with no name yet, so that count cannot help them. C and D overlap: 722 of the 869 blocks in D's top fifth also have a named
-neighbor, so they are not two independent confirmations. In D, the memory holds seven dimensions, leaving out the month.
+neighbor, so they are not two independent confirmations. D and E share 562 of their 869 blocks. In D and E the
+models use seven dimensions, leaving out the month.
+
+E's picks are in a second frozen file, SHA-256:
+
+`7513e0bcd487b47740173452ad3e9045df5e3f2f5165a92ae007a9c4632cb5f5`
 
 ## Limits
 
