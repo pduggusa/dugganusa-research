@@ -61,6 +61,11 @@ from the papers' own text: scorecards, corrections and the v2.13.0 self-audit.
 | `interstellar-p3-outgassing-increases` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2027-06-30 | open |
 | `interstellar-p4-jet-geometry-changes` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2027-06-30 | open |
 | `interstellar-juice-pep-metallic-nanoparticles` | [interstellar-engineering-analysis](../methodologies/interstellar-engineering-analysis.md) | 2027-06-30 (proposed) | open |
+| `blocks-neighbor-named-lift` | [how-many-dimensions](../methodologies/how-many-dimensions.md) | 2027-07-08 | open |
+| `blocks-neighbor-named-same-kind` | [how-many-dimensions](../methodologies/how-many-dimensions.md) | 2027-07-08 | open |
+| `blocks-neighbor-named-blind` | [how-many-dimensions](../methodologies/how-many-dimensions.md) | 2027-07-08 | open |
+| `blocks-degree-8-memory-blind` | [how-many-dimensions](../methodologies/how-many-dimensions.md) | 2027-07-08 | open |
+| `blocks-logistic-blind` | [how-many-dimensions](../methodologies/how-many-dimensions.md) | 2027-07-08 | open |
 | `qec-bloom-retires-70-80pct` | [bloom-markov-syndrome-prefilter-qec](../methodologies/bloom-markov-syndrome-prefilter-qec.md) | 2027-12-31 (proposed) | open |
 | `qec-deep-decoder-residual-5pct` | [bloom-markov-syndrome-prefilter-qec](../methodologies/bloom-markov-syndrome-prefilter-qec.md) | 2027-12-31 (proposed) | open |
 | `qec-order-of-magnitude-throughput` | [bloom-markov-syndrome-prefilter-qec](../methodologies/bloom-markov-syndrome-prefilter-qec.md) | 2027-12-31 (proposed) | open |

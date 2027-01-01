@@ -65,6 +65,7 @@ Every paper below exists in this repository. Its **standing** comes from the sel
 
 | Framework | Standing |
 |-----------|----------|
+| [How Many Dimensions Are Enough?](./methodologies/how-many-dimensions.md) | New 2027-01-01: our own predictor **failed** its replay and its 22% is explained; a better lead is unproven; five predictions registered, judged by 2027-07-08. No novelty claim |
 | [Did We See the AI Attackers First? A Pre-Registered Audit](./methodologies/preregistered-lead-claim-audit.md) | New 2026-12-22: pre-registered, adversarial, receipts only. **Partly holds:** looking early (2025-11-06), one weak observation, not first |
 | [Edge Decoys Feeding a Public Blocklist](./methodologies/edge-decoys-to-public-blocklist.md) | New 2026-12-14: dated method note; decoy trips published at confidence 95; cannot tell a model from a person |
 | [Reconciling a Partly Redacted Release in 35 Minutes](./methodologies/reconciling-a-redacted-release-in-35-minutes.md) | New 2026-12-23: inventory, redaction census, documents the release names but lacks, and a negative control that threw out our own fill method. Effort ledger: 2.8% of commits |
